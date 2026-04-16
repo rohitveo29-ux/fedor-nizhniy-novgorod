@@ -1181,6 +1181,7 @@ h4 { font-size: 18px; letter-spacing: -0.01em; }
 .chat-action--phone .chat-action-icon { background: #edf3ec; color: #346538; }
 .chat-action--wa    .chat-action-icon { background: #e2f7e2; color: #1a7a3a; }
 .chat-action--tg    .chat-action-icon { background: #e1f0fe; color: #1a6aaa; }
+.chat-action--max   .chat-action-icon { background: #ede8fc; color: #5b35cc; }
 .chat-action--photo .chat-action-icon { background: var(--gold-bg); color: var(--gold-2); }
 
 .chat-action-text strong {

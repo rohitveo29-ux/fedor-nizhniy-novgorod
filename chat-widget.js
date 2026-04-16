@@ -4,6 +4,7 @@
   const PHONE      = '+79063677868';
   const WA_BASE    = 'https://wa.me/79063677868';
   const TG_BASE    = 'https://t.me/+79063677868';
+  const MAX_LINK   = 'https://max.ru/u/fedor_pamyatniki'; // ← заменить на реальную ссылку профиля Max
   const WA_PHOTO   = WA_BASE + '?text=' + encodeURIComponent('Здравствуйте! Хочу узнать стоимость памятника. Пришлю фото примера.');
   const WA_DEFAULT = WA_BASE + '?text=' + encodeURIComponent('Здравствуйте! Хочу обсудить заказ памятника.');
 
@@ -49,6 +50,18 @@
             <span class="chat-action-text">
               <strong>Telegram</strong>
               <small>Написать в Telegram</small>
+            </span>
+          </a>
+
+          <a href="${MAX_LINK}" class="chat-action chat-action--max" target="_blank" rel="noopener noreferrer">
+            <span class="chat-action-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.5 14h-1.875v-5.25l-2.625 3.375-2.625-3.375V16H7.5V8h1.688l2.812 3.75L14.813 8H16.5v8z"/>
+              </svg>
+            </span>
+            <span class="chat-action-text">
+              <strong>Max</strong>
+              <small>Написать в Max</small>
             </span>
           </a>
 
